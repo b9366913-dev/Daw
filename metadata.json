@@ -1,0 +1,6 @@
+{
+  "name": "GothicPulse",
+  "description": "Mobile-first gothic/industrial dark trap melody generator and modular beat rack with Web Audio preview and multi-stem MIDI export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
